@@ -11,7 +11,7 @@ I'm an engineer passionate about applying computer vision and deep learning mode
 
 ##  Tech Stack
 **Languages:** Python | C++ | MATLAB  
-**Frameworks:** PyTorch | numpy | Scikit-learn | TensorFlow | OpenCV | YOLO | MMDetection3D | ONNX Runtime | CUDA 
+**Frameworks:** PyTorch | numpy | Scikit-learn | TensorFlow | OpenCV | YOLO | MMDetection3D | ONNX Runtime 
 **Focus Areas:** Computer Vision | 3D Perception | Deep Learning
 
 ##  Featured Projects
