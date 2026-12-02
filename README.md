@@ -25,5 +25,6 @@ I'm an engineer passionate about applying computer vision and deep learning mode
 
 ##  Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soubhik-sinha-majumdar/)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soubhiksinhamajumdar@gmail.com)
 
 Always eager to collaborate on computer vision and autonomous systems projects!
