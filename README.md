@@ -9,9 +9,9 @@ I'm an engineer passionate about applying computer vision and deep learning mode
 - **SLAM & Visual Odometry** for robotics applications
 - **3D reconstruction** using SfM-MVS; NeRF & Gaussian Splatting
 
-##  Tech Stack
-**Languages:** Python | C++ | MATLAB  
-**Frameworks:** PyTorch | numpy | Scikit-learn | TensorFlow | OpenCV | YOLO | MMDetection3D | ONNX Runtime 
+## Tech Stack
+**Languages:** Python | C++ | MATLAB <br>
+**Frameworks:** PyTorch | numpy | Scikit-learn | TensorFlow | OpenCV | YOLO | MMDetection3D | ONNX Runtime | CUDA <br>
 **Focus Areas:** Computer Vision | 3D Perception | Deep Learning
 
 ##  Featured Projects
