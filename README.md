@@ -23,7 +23,7 @@ I'm an engineer passionate about applying computer vision and deep learning mode
 - **[SfM-MVS 3D Reconstruction](https://github.com/SoubhikMajumdar/3D-Reconstruction-Mapping)** - Structure from Motion and Multi-View Stereo 3D reconstruction (COLMAP South Building)
 - **[Visual SLAM](https://github.com/SoubhikMajumdar/Visual-SLAM-GTSAM)** - Stereo visual SLAM pipeline for KITTI Odometry with ORB+RANSAC, landmark mapping, GTSAM iSAM2 pose-graph optimization
 
-## Connect
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/soubhik-sinha-majumdar/)
+##  Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soubhik-sinha-majumdar/)
 
 Always eager to collaborate on computer vision and autonomous systems projects!
