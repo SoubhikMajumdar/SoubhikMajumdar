@@ -11,8 +11,8 @@ I'm an engineer passionate about applying computer vision and deep learning mode
 
 ##  Tech Stack
 **Languages:** Python | C++ | MATLAB  
-**Frameworks:** PyTorch | numpy | Scikit-learn | TensorFlow | OpenCV | YOLO | MMDetection3D | ROS  
-**Focus Areas:** Computer Vision | 3D Perception | Deep Learning | Vision-Language Models
+**Frameworks:** PyTorch | numpy | Scikit-learn | TensorFlow | OpenCV | YOLO | MMDetection3D | ONNX Runtime | CUDA
+**Focus Areas:** Computer Vision | 3D Perception | Deep Learning
 
 ##  Featured Projects
 - **[Multimodal Driving Scene Understanding](https://github.com/SoubhikMajumdar/multimodal-drive-scene-understanding)** - 360° autonomous driving scene understanding with Qwen2-VL, using an LLM router for multi-camera, spatially-aware Q&A
